@@ -6,4 +6,4 @@ MeteoNode is a simple device which senses ambient **temperature** and **humidity
 
 As a communication module it uses BLE module SPBTLE-RF from ST:
 
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fsigma.octopart.com%2F83129805%2Fimage%2FSTMicroelectronics-SPBTLE-RF.jpg&f=1&nofb=1)
+![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fsigma.octopart.com%2F83129805%2Fimage%2FSTMicroelectronics-SPBTLE-RF.jpg&f=1&nofb=1){ width=60%,height:30px }
